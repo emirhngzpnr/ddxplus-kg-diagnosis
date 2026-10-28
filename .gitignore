@@ -16,3 +16,8 @@ tmp/
 *.db
 *.zip
 *.log
+
+# Local model transfer and new run outputs
+artifacts/
+local_data/
+runs/

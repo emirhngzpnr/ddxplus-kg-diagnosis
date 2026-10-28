@@ -1,0 +1,42 @@
+{
+  "config": {
+    "seed": 42,
+    "train_n": 1020077,
+    "validation_n": 132448,
+    "batch_size": 16,
+    "hidden": 64,
+    "layers": 3,
+    "dropout": 0.1,
+    "lr": 0.001,
+    "weight_decay": 0.0001,
+    "max_epochs": 5,
+    "patience": 2,
+    "checkpoint_every_batches": 500,
+    "test_used": false,
+    "initialization": "fresh random, or resume same full run",
+    "architecture": "residual GraphSAGE; ReLU((message+previous)/2); no sample weighting",
+    "selection": "minimum validation cross entropy",
+    "device": "cuda"
+  },
+  "model_code_sha256": "fd203d11411fee387c4381ec670b2b1c171f0f39356cfe3d57604af48e6d37c8",
+  "residual_code_sha256": "993967a464c373aade1db0c8dce09a426d580cd81fc80fa7d2bda8f991e0c2bf",
+  "training_code_sha256": "d7fddf6f6f78c91704edd7047553dd743cb49384605f567a54de4cb407fed3ee",
+  "prepared_data": {
+    "counts": {
+      "train": 1020077,
+      "validate": 132448
+    },
+    "test_accessed": false,
+    "source_archives": {
+      "train": "174ae1d56f36a15b7144838ecd214e1e1748a5369fc90c559529b6dc6ecfb218",
+      "validate": "625a96855becf0efe5da339fd3d440aa99597d48f784957a97dacc3fceaa7e40"
+    },
+    "exclusions_sha256": "6b53de96d188c7e2960d22c237b8575e0ef7a12aabb497ad2a52b3e7c49a7e2e",
+    "metadata_sha256": {
+      "classes.json": "b25521afdf462b60077c5313629f47b7990ab3676cebfacf8c598d20c1bcbb0c",
+      "release_conditions.json": "12046e28d5c51cc1c1f8ceda46e6a2265c1dee8f0595a9a1f347eea637584b7f",
+      "release_evidences.json": "db92f458f30d4c80b252fad65790170b07f610a0e7c2fa740ef8b7cca6d7b466"
+    },
+    "database_sha256": "fb125770bd3f33171f93e0ec0a848e45ea12f45de19990f9b790658e4175a074"
+  }
+}

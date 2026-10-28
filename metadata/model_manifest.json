@@ -1,0 +1,14 @@
+{
+  "checkpoint_sha256": "99b62ef9d0b08596c1906727728d2bc5c769ab35028376341546c4138cf5f187",
+  "epoch": 4,
+  "metadata_sha256": {
+    "classes.json": "b25521afdf462b60077c5313629f47b7990ab3676cebfacf8c598d20c1bcbb0c",
+    "release_conditions.json": "12046e28d5c51cc1c1f8ceda46e6a2265c1dee8f0595a9a1f347eea637584b7f",
+    "release_evidences.json": "db92f458f30d4c80b252fad65790170b07f610a0e7c2fa740ef8b7cca6d7b466"
+  },
+  "sources": {
+    "base_model": "C:\\Users\\EMİRHAN\\Documents\\ddxplus-kg-diagnosis\\notebooks\\graphsage_pilot\\train_pilot.py",
+    "residual_model": "C:\\Users\\EMİRHAN\\Documents\\ChatGPT\\Bitirme Projesi\\graphsage_residual\\residual_model.py"
+  },
+  "note": "Source paths are provenance only, not runtime dependencies. No weights changed."
+}

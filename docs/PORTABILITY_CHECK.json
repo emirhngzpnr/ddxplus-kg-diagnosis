@@ -1,0 +1,12 @@
+{
+  "date": "2026-10-28",
+  "device": "cpu",
+  "torch": "2.7.1+cu128",
+  "original_vs_portable_logits_max_abs_difference": 0.0,
+  "checked_training_graphs": 5,
+  "example_graph_tensor_equality": true,
+  "new_document_relative_links_checked": 14,
+  "new_training": false,
+  "test_opened": false,
+  "clean_environment_install_tested": false
+}
