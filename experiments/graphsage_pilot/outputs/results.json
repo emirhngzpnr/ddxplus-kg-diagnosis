@@ -1,0 +1,102 @@
+{
+  "config": {
+    "seed": 42,
+    "hidden": 64,
+    "layers": 3,
+    "batch_size": 16,
+    "epochs": 5,
+    "lr": 0.001,
+    "dropout": 0.1,
+    "weight_decay": 0.0001,
+    "train_n": 1568,
+    "validation_n": 392,
+    "test_used": false,
+    "sampling": "class balanced pilot",
+    "numeric_scaling": "age/100; ordinal values scaled by metadata range",
+    "initial_evidence_used": false,
+    "default_observations": "retained with explicit default feature",
+    "layer_aggregation": "mean within relations and mean across relations"
+  },
+  "environment": {
+    "python": "3.11.8",
+    "torch": "2.7.1+cu128",
+    "pyg": "2.6.1",
+    "cuda_runtime": "12.8",
+    "device": "cuda",
+    "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU"
+  },
+  "parameters": 331185,
+  "before_training": {
+    "loss": 3.8962967103841355,
+    "top1": 0.015306122448979591,
+    "top3": 0.04846938775510204,
+    "top5": 0.08673469387755102,
+    "macro_f1": 0.000960384146310389
+  },
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 3.618808237873778,
+      "validation_loss": 2.886560688213426,
+      "validation_top1": 0.28316326530612246,
+      "validation_top3": 0.4489795918367347,
+      "validation_top5": 0.5739795918367347,
+      "validation_macro_f1": 0.21323324739933014
+    },
+    {
+      "epoch": 2,
+      "train_loss": 2.093079383275947,
+      "validation_loss": 1.1428815825861327,
+      "validation_top1": 0.7321428571428571,
+      "validation_top3": 0.9438775510204082,
+      "validation_top5": 0.9897959183673469,
+      "validation_macro_f1": 0.6963630318641663
+    },
+    {
+      "epoch": 3,
+      "train_loss": 1.010009846517018,
+      "validation_loss": 0.5735719907572683,
+      "validation_top1": 0.8443877551020408,
+      "validation_top3": 0.9974489795918368,
+      "validation_top5": 1.0,
+      "validation_macro_f1": 0.8250378370285034
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.528303107588875,
+      "validation_loss": 0.2340916434435972,
+      "validation_top1": 0.9311224489795918,
+      "validation_top3": 1.0,
+      "validation_top5": 1.0,
+      "validation_macro_f1": 0.9222691059112549
+    },
+    {
+      "epoch": 5,
+      "train_loss": 0.3201626568880616,
+      "validation_loss": 0.17058767175434955,
+      "validation_top1": 0.9362244897959183,
+      "validation_top3": 1.0,
+      "validation_top5": 1.0,
+      "validation_macro_f1": 0.9239658713340759
+    }
+  ],
+  "best_epoch": 5,
+  "best_validation": {
+    "loss": 0.17058767471937653,
+    "top1": 0.9362244897959183,
+    "top3": 1.0,
+    "top5": 1.0,
+    "macro_f1": 0.9239658713340759
+  },
+  "training_seconds": 17.689711699989857,
+  "peak_allocated_vram_mib": 51.1328125,
+  "checks": {
+    "output_shape": [
+      1,
+      49
+    ],
+    "target_independent_graph": true,
+    "disease_embedding_gradient_sum": 0.10221986472606659
+  },
+  "note": "Only balanced pilot validation. No full-dataset or test-performance claim."
+}

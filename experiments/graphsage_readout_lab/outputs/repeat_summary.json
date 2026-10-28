@@ -1,0 +1,108 @@
+{
+  "runs": [
+    {
+      "seed": 42,
+      "variant": "baseline",
+      "epochs": 5,
+      "best_epoch": 4,
+      "wrong": 211,
+      "acute": 1127,
+      "chronic": 2092,
+      "acute_recall": 0.8557327258921792,
+      "top1": 0.9669899874843555,
+      "loss": 0.09200784108443873,
+      "macro_f1": 0.9957384467124939,
+      "confirm_evaluated": false,
+      "test_used": false
+    },
+    {
+      "seed": 42,
+      "variant": "late_mean",
+      "epochs": 5,
+      "best_epoch": 5,
+      "wrong": 203,
+      "acute": 1134,
+      "chronic": 2090,
+      "acute_recall": 0.8610478359908884,
+      "top1": 0.9682415519399249,
+      "loss": 0.09085356787325646,
+      "macro_f1": 0.9967643618583679,
+      "confirm_evaluated": false,
+      "test_used": false
+    },
+    {
+      "seed": 17,
+      "variant": "baseline",
+      "epochs": 4,
+      "best_epoch": 2,
+      "wrong": 213,
+      "acute": 1129,
+      "chronic": 2090,
+      "acute_recall": 0.8572513287775246,
+      "top1": 0.9666770963704631,
+      "loss": 0.09593551060563586,
+      "macro_f1": 0.9951006770133972,
+      "confirm_evaluated": false,
+      "test_used": false
+    },
+    {
+      "seed": 17,
+      "variant": "late_mean",
+      "epochs": 5,
+      "best_epoch": 5,
+      "wrong": 206,
+      "acute": 1128,
+      "chronic": 2094,
+      "acute_recall": 0.856492027334852,
+      "top1": 0.9677722152690864,
+      "loss": 0.09015487002058793,
+      "macro_f1": 0.9964149594306946,
+      "confirm_evaluated": false,
+      "test_used": false
+    },
+    {
+      "seed": 123,
+      "variant": "baseline",
+      "epochs": 5,
+      "best_epoch": 5,
+      "wrong": 217,
+      "acute": 1104,
+      "chronic": 2107,
+      "acute_recall": 0.8382687927107062,
+      "top1": 0.9660513141426783,
+      "loss": 0.09176121344820659,
+      "macro_f1": 0.9962537288665771,
+      "confirm_evaluated": false,
+      "test_used": false
+    },
+    {
+      "seed": 123,
+      "variant": "late_mean",
+      "epochs": 5,
+      "best_epoch": 5,
+      "wrong": 214,
+      "acute": 1116,
+      "chronic": 2099,
+      "acute_recall": 0.8473804100227791,
+      "top1": 0.9665206508135169,
+      "loss": 0.09091764915736814,
+      "macro_f1": 0.9959994554519653,
+      "confirm_evaluated": false,
+      "test_used": false
+    }
+  ],
+  "means": {
+    "baseline": {
+      "acute_recall": 0.85041761579347,
+      "top1": 0.966572799332499,
+      "loss": 0.09323485504609373,
+      "macro_f1": 0.9956976175308228
+    },
+    "late_mean": {
+      "acute_recall": 0.8549734244495065,
+      "top1": 0.967511472674176,
+      "loss": 0.09064202901707084,
+      "macro_f1": 0.9963929255803426
+    }
+  }
+}

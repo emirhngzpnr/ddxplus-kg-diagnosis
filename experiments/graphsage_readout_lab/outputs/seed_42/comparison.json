@@ -1,0 +1,222 @@
+{
+  "baseline": {
+    "best_epoch": 4,
+    "parameters": 331185,
+    "metrics": {
+      "loss": 0.09200784108443873,
+      "top1": 0.9669899874843555,
+      "top3": 1.0,
+      "macro_f1": 0.9957384467124939,
+      "pair": {
+        "Acute rhinosinusitis": {
+          "n": 1317,
+          "correct": 1127,
+          "recall": 0.8557327258921792,
+          "precision": 0.9860017497812773,
+          "f1": 0.916260162601626,
+          "shared_support": {
+            "n": 219,
+            "correct": 29
+          }
+        },
+        "Chronic rhinosinusitis": {
+          "n": 2108,
+          "correct": 2092,
+          "recall": 0.9924098671726755,
+          "precision": 0.9167397020157756,
+          "f1": 0.9530751708428246,
+          "shared_support": {
+            "n": 1363,
+            "correct": 1347
+          }
+        }
+      },
+      "pair_mean_f1": 0.9346676667222253
+    },
+    "pilot_gates": {
+      "acute_recall_gain_2pp": false,
+      "chronic_recall_drop_at_most_0_2pp": true,
+      "acute_precision_drop_at_most_0_2pp": true,
+      "pair_mean_f1_improves": false,
+      "macro_f1_drop_at_most_0_001": true,
+      "top3_not_lower": true
+    },
+    "pilot_gates_passed": false
+  },
+  "late_mean": {
+    "best_epoch": 5,
+    "parameters": 334321,
+    "metrics": {
+      "loss": 0.09085356787325646,
+      "top1": 0.9682415519399249,
+      "top3": 1.0,
+      "macro_f1": 0.9967643618583679,
+      "pair": {
+        "Acute rhinosinusitis": {
+          "n": 1317,
+          "correct": 1134,
+          "recall": 0.8610478359908884,
+          "precision": 0.984375,
+          "f1": 0.9185905224787363,
+          "shared_support": {
+            "n": 219,
+            "correct": 36
+          }
+        },
+        "Chronic rhinosinusitis": {
+          "n": 2108,
+          "correct": 2090,
+          "recall": 0.99146110056926,
+          "precision": 0.9194896612406511,
+          "f1": 0.9541200639123488,
+          "shared_support": {
+            "n": 1363,
+            "correct": 1345
+          }
+        }
+      },
+      "pair_mean_f1": 0.9363552931955426
+    },
+    "pilot_gates": {
+      "acute_recall_gain_2pp": false,
+      "chronic_recall_drop_at_most_0_2pp": true,
+      "acute_precision_drop_at_most_0_2pp": true,
+      "pair_mean_f1_improves": true,
+      "macro_f1_drop_at_most_0_001": true,
+      "top3_not_lower": true
+    },
+    "pilot_gates_passed": false
+  },
+  "late_meanmax": {
+    "best_epoch": 5,
+    "parameters": 337457,
+    "metrics": {
+      "loss": 0.08985731937264703,
+      "top1": 0.967459324155194,
+      "top3": 1.0,
+      "macro_f1": 0.9966915845870972,
+      "pair": {
+        "Acute rhinosinusitis": {
+          "n": 1317,
+          "correct": 1123,
+          "recall": 0.8526955201214882,
+          "precision": 0.9894273127753304,
+          "f1": 0.9159869494290375,
+          "shared_support": {
+            "n": 219,
+            "correct": 25
+          }
+        },
+        "Chronic rhinosinusitis": {
+          "n": 2108,
+          "correct": 2096,
+          "recall": 0.9943074003795066,
+          "precision": 0.9152838427947598,
+          "f1": 0.9531605275125057,
+          "shared_support": {
+            "n": 1363,
+            "correct": 1351
+          }
+        }
+      },
+      "pair_mean_f1": 0.9345737384707715
+    },
+    "pilot_gates": {
+      "acute_recall_gain_2pp": false,
+      "chronic_recall_drop_at_most_0_2pp": true,
+      "acute_precision_drop_at_most_0_2pp": true,
+      "pair_mean_f1_improves": false,
+      "macro_f1_drop_at_most_0_001": true,
+      "top3_not_lower": true
+    },
+    "pilot_gates_passed": false
+  },
+  "early_meanmax": {
+    "best_epoch": 4,
+    "parameters": 337457,
+    "metrics": {
+      "loss": 0.08948844707771919,
+      "top1": 0.9679286608260326,
+      "top3": 1.0,
+      "macro_f1": 0.9964264631271362,
+      "pair": {
+        "Acute rhinosinusitis": {
+          "n": 1317,
+          "correct": 1127,
+          "recall": 0.8557327258921792,
+          "precision": 0.9894644424934153,
+          "f1": 0.9177524429967426,
+          "shared_support": {
+            "n": 219,
+            "correct": 29
+          }
+        },
+        "Chronic rhinosinusitis": {
+          "n": 2108,
+          "correct": 2096,
+          "recall": 0.9943074003795066,
+          "precision": 0.9168853893263342,
+          "f1": 0.9540282203004097,
+          "shared_support": {
+            "n": 1363,
+            "correct": 1351
+          }
+        }
+      },
+      "pair_mean_f1": 0.9358903316485762
+    },
+    "pilot_gates": {
+      "acute_recall_gain_2pp": false,
+      "chronic_recall_drop_at_most_0_2pp": true,
+      "acute_precision_drop_at_most_0_2pp": true,
+      "pair_mean_f1_improves": true,
+      "macro_f1_drop_at_most_0_001": true,
+      "top3_not_lower": true
+    },
+    "pilot_gates_passed": false
+  },
+  "question_mean": {
+    "best_epoch": 5,
+    "parameters": 334321,
+    "metrics": {
+      "loss": 0.09058576184329185,
+      "top1": 0.968397997496871,
+      "top3": 1.0,
+      "macro_f1": 0.9967813491821289,
+      "pair": {
+        "Acute rhinosinusitis": {
+          "n": 1317,
+          "correct": 1139,
+          "recall": 0.8648443432042521,
+          "precision": 0.9810508182601206,
+          "f1": 0.9192897497982244,
+          "shared_support": {
+            "n": 219,
+            "correct": 41
+          }
+        },
+        "Chronic rhinosinusitis": {
+          "n": 2108,
+          "correct": 2086,
+          "recall": 0.9895635673624289,
+          "precision": 0.9213780918727915,
+          "f1": 0.9542543458371455,
+          "shared_support": {
+            "n": 1363,
+            "correct": 1341
+          }
+        }
+      },
+      "pair_mean_f1": 0.936772047817685
+    },
+    "pilot_gates": {
+      "acute_recall_gain_2pp": false,
+      "chronic_recall_drop_at_most_0_2pp": false,
+      "acute_precision_drop_at_most_0_2pp": false,
+      "pair_mean_f1_improves": true,
+      "macro_f1_drop_at_most_0_001": true,
+      "top3_not_lower": true
+    },
+    "pilot_gates_passed": false
+  }
+}

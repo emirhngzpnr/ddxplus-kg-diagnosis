@@ -1,0 +1,76 @@
+{
+  "config": {
+    "seed": 42,
+    "train_n": 1020077,
+    "validation_n": 132448,
+    "batch_size": 16,
+    "hidden": 64,
+    "layers": 3,
+    "dropout": 0.1,
+    "lr": 0.001,
+    "weight_decay": 0.0001,
+    "max_epochs": 5,
+    "patience": 2,
+    "checkpoint_every_batches": 500,
+    "test_used": false,
+    "initialization": "fresh random, or resume same full run",
+    "selection": "minimum validation cross entropy",
+    "device": "cuda",
+    "loss": "mean(sample_weight * cross_entropy); class-normalized acute subgroup weighting",
+    "loss_weights": {
+      "definition": "Acute target AND neither E_91 nor E_209 in recorded evidence",
+      "training_acute_n": 13578,
+      "training_acute_hard_n": 4392,
+      "hard_acute_weight": 2.0,
+      "other_acute_weight": 0.5218811234487263,
+      "all_other_diseases_weight": 1.0,
+      "training_mean_acute_weight": 1.0,
+      "validation_labels_not_used_to_compute_weights": true,
+      "status": "prepared; not trained"
+    }
+  },
+  "best_epoch": 1,
+  "best_validation": {
+    "loss": 0.009973454068171319,
+    "top1": 0.9967836433921237,
+    "top3": 0.9999848997342353,
+    "top5": 1.0,
+    "macro_f1": 0.9953966736793518,
+    "n": 132448
+  },
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.033782243650252675,
+      "validation_loss": 0.009973454068171319,
+      "validation_top1": 0.9967836433921237,
+      "validation_top3": 0.9999848997342353,
+      "validation_top5": 1.0,
+      "validation_macro_f1": 0.9953966736793518,
+      "validation_n": 132448
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.015158580108244273,
+      "validation_loss": 0.011841709718572587,
+      "validation_top1": 0.9969421961826528,
+      "validation_top3": 0.9999848997342353,
+      "validation_top5": 1.0,
+      "validation_macro_f1": 0.9955512881278992,
+      "validation_n": 132448
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.01607891224572159,
+      "validation_loss": 0.012668757773165736,
+      "validation_top1": 0.996745892727712,
+      "validation_top3": 0.999977349601353,
+      "validation_top5": 0.9999924498671177,
+      "validation_macro_f1": 0.9953752756118774,
+      "validation_n": 132448
+    }
+  ],
+  "elapsed_seconds": 7713.46210590002,
+  "test_used": false,
+  "note": "Development validation; no final test evaluation. Validation has previously guided model development."
+}

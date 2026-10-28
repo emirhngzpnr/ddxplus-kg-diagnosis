@@ -1,0 +1,44 @@
+{
+  "before": {
+    "Acute rhinosinusitis": {
+      "n": 1866,
+      "correct": 1528,
+      "recall": 0.8188638799571275,
+      "precision": 0.999345977763244,
+      "f1": 0.9001472754050074
+    },
+    "Chronic rhinosinusitis": {
+      "n": 2717,
+      "correct": 2716,
+      "recall": 0.9996319470003681,
+      "precision": 0.8890343698854337,
+      "f1": 0.9410949410949411
+    }
+  },
+  "after": {
+    "Acute rhinosinusitis": {
+      "n": 1866,
+      "correct": 1539,
+      "recall": 0.8247588424437299,
+      "precision": 1.0,
+      "f1": 0.9039647577092511
+    },
+    "Chronic rhinosinusitis": {
+      "n": 2717,
+      "correct": 2717,
+      "recall": 1.0,
+      "precision": 0.8925755584756899,
+      "f1": 0.943239021003298
+    }
+  },
+  "criteria": {
+    "acute_recall_gain_at_least_2_percentage_points": false,
+    "chronic_recall_at_least_99_5_percent": true,
+    "acute_precision_at_least_99_5_percent": true,
+    "pair_mean_f1_improves": true,
+    "overall_macro_f1_drop_at_most_0_001": true,
+    "top3_at_least_99_99_percent": true
+  },
+  "all_criteria_passed": false,
+  "note": "Exploratory development-validation comparison, not independent test or statistical significance proof. Original model not replaced."
+}

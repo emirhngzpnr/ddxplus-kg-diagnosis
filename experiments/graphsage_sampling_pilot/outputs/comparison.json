@@ -1,0 +1,48 @@
+{
+  "uniform": {
+    "metrics": {
+      "loss": 0.13166468404065668,
+      "top1": 0.955598260341863,
+      "top3": 1.0,
+      "top5": 1.0,
+      "macro_f1": 0.9946686029434204,
+      "n": 9887
+    },
+    "epoch": 3,
+    "Acute rhinosinusitis": {
+      "n": 2757,
+      "correct": 2403,
+      "recall": 0.8715995647442872,
+      "precision": 0.9689516129032258
+    },
+    "Chronic rhinosinusitis": {
+      "n": 4134,
+      "correct": 4057,
+      "recall": 0.9813739719400096,
+      "precision": 0.9197460893221492
+    }
+  },
+  "balanced": {
+    "metrics": {
+      "loss": 0.23464890528223295,
+      "top1": 0.8233033276019015,
+      "top3": 1.0,
+      "top5": 1.0,
+      "macro_f1": 0.9861587285995483,
+      "n": 9887
+    },
+    "epoch": 3,
+    "Acute rhinosinusitis": {
+      "n": 2757,
+      "correct": 2707,
+      "recall": 0.9818643453028655,
+      "precision": 0.6162076030047803
+    },
+    "Chronic rhinosinusitis": {
+      "n": 4134,
+      "correct": 2448,
+      "recall": 0.5921625544267054,
+      "precision": 0.9799839871897518
+    }
+  }
+}
