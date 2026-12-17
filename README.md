@@ -2,6 +2,14 @@
 
 Bilgisayar mühendisliği bitirme projesi. Sentetik hasta semptomları ve öyküsünden 49 hastalığı sıralar.
 
+## Danışman raporları ve Aralık 2026 güncellemesi
+
+[Proje raporu PDF](docs/danisman/DDXPlus_Nihai_Proje_Raporu.pdf) · [Word](docs/danisman/DDXPlus_Nihai_Proje_Raporu.docx) · [Etkileşimli rapor ve altı graf](docs/danisman/DDXPlus_Nihai_Proje_Raporu.html) · [Graf ve etiket sunumu](docs/danisman/DDXPlus_Graf_Etiket_Tasarimi.pptx) · [Diğer belgeler](docs/danisman)
+
+**Kasım raporundan sonraki çalışma** → [Aralık XAI sonuçları ve çalıştırma adımları](xai_analiz/README.md). 4.583 doğrulama hastasında 78.569 soru çıkarma deneyi tamamlandı. Tahmine duyarlılık analizi yapıldı. Bağımsız test ve LLM açıklamaları bekliyor.
+
+HTML dosyalarını indirip tarayıcıda açın. Raporları incelemek için kurulum gerekmez.
+
 ## Buradan başlayın
 
 1. [Deney günlüğü ve karşılaştırmalar](docs/DENEY_GUNLUGU.md): ne yaptık, neden yaptık, neyi seçtik?

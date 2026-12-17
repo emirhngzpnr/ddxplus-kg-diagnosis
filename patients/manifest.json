@@ -1,0 +1,17 @@
+[
+  {
+    "file": "patients/hasta_1.json",
+    "expected_first": "Acute rhinosinusitis",
+    "expected_rank": 1
+  },
+  {
+    "file": "patients/hasta_2.json",
+    "expected_first": "Chronic rhinosinusitis",
+    "expected_rank": 2
+  },
+  {
+    "file": "patients/hasta_3.json",
+    "expected_first": "URTI",
+    "expected_rank": 6
+  }
+]

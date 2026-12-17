@@ -21,3 +21,11 @@ tmp/
 artifacts/
 local_data/
 runs/
+
+/outputs/
+/UC_HASTA_RAPORU.html
+/xai_analiz/vaka.json
+/xai_analiz/akut.json
+/xai_analiz/kronik.json
+/xai_analiz/tum.json
+/xai_analiz/duyarlilik.json
